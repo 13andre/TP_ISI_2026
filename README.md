@@ -7,7 +7,7 @@ Licenciatura em Engenharia de Sistemas Informáticos · Escola Superior de Tecno
 * **Autor:** André Ferreira 21147
 * **Repositório:** https://github.com/13andre/TP\_ISI\_2026
 
-**Vídeo de demonstração:** https://www.youtube.com/watch?v=xG9Om7\_j5MQ
+**Vídeo de demonstração:** [https://www.youtube.com/watch?v=xG9Om7\_j5MQ](https://www.youtube.com/watch?v=xG9Om7_j5MQ)
 
 \---
 
